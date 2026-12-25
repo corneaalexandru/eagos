@@ -1,5 +1,9 @@
 # Release history
 
+## Unreleased
+
+Pauses feature work on the Python engine and documents its known limits. Names CICADA Enterprise as the copyright owner in NOTICE, by owner decision of 2026-12-25. Governance behavior and the released version are unchanged.
+
 ## 5.1.1
 
 Adds owner-approved Apache-2.0 licensing, attribution, security and contribution guidance. Governance behavior is unchanged; existing release tags are preserved.
