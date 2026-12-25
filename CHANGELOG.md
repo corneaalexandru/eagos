@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-Pauses feature work on the Python engine and documents its known limits. Governance behavior and the released version are unchanged.
+Pauses feature work on the Python engine and documents its known limits. Names CICADA Enterprise as the copyright owner in NOTICE, by owner decision of 2026-12-25. Governance behavior and the released version are unchanged.
 
 ## 5.1.1
 
