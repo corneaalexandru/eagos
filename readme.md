@@ -31,6 +31,17 @@ For example: “I have this business idea. Help me investigate it.” Clarify th
 
 ## Optional Python engine
 
+> **Status: paused since 2026-12-25.** The engine receives fixes for existing users but no new features while the methodology is simplified and tested. Treat it as experimental.
+
+Known limits in 5.1.1, for hosts to cover:
+
+- A grant has no field for targets, although the contract asks for them. Check recipients and destinations yourself.
+- Unknown policy keys are ignored, so a misspelled restriction has no effect. Validate keys before use.
+- `authority_reasons` does not report that an action needs a decision or evidence. Decide when to require `validate_decision`.
+- `authority_kind`, risk and reversibility are taken as declared. Derive them from the actual tool, not from the agent.
+- The method for computing `task_hash` is not specified. Use one canonical form throughout an integration.
+- A director is only an identifier. Verify that a real, authorized person approved.
+
 Use Python 3.9 or later. The library checks explicit rules; people and agents assess evidence quality and make judgments. See the contract's implementation boundary before integrating it.
 
 The [governance API](eagos/governance.py) exposes `validate_policy`, `authority_reasons`, `validate_decision` and `process_reasons`; [tests](tests/test_governance.py) contain executable examples. Existing schema-1 policies declaring 5.0.x remain accepted.
